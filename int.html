@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Special Message</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+overflow:hidden;
+}
+
+/* Pages */
+
+.page{
+display:none;
+height:100vh;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+color:white;
+}
+
+.active{
+display:flex;
+}
+
+/* Backgrounds */
+
+.bg1{
+background:linear-gradient(45deg,#ff4d6d,#ff8fab);
+}
+
+.bg2{
+background:linear-gradient(45deg,#8338ec,#ff006e);
+}
+
+/* Card */
+
+.card{
+background:rgba(255,255,255,0.2);
+padding:25px;
+border-radius:25px;
+width:85%;
+max-width:350px;
+}
+
+/* Emoji */
+
+.emoji{
+font-size:90px;
+animation:float 2s infinite;
+}
+
+/* Animation */
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0);}
+}
+
+/* Text */
+
+h1{
+font-size:28px;
+line-height:1.5;
+}
+
+/* Button */
+
+button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+border-radius:30px;
+font-size:18px;
+background:white;
+color:#ff006e;
+}
+
+/* Hearts */
+
+.hearts{
+position:absolute;
+font-size:30px;
+animation:up 6s linear infinite;
+}
+
+@keyframes up{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+100%{
+transform:translateY(-100vh);
+opacity:1;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Hearts -->
+
+<div class="hearts" style="left:10%;">💖</div>
+<div class="hearts" style="left:30%;animation-delay:2s;">💌</div>
+<div class="hearts" style="left:50%;animation-delay:4s;">💖</div>
+<div class="hearts" style="left:70%;animation-delay:1s;">😻</div>
+<div class="hearts" style="left:90%;animation-delay:3s;">❤️</div>
+
+<!-- Page 1 -->
+
+<div class="page bg1 active" id="page1">
+
+<div class="card">
+
+<div class="emoji">💌👀</div>
+
+<h1>
+Aaj kal kuch logon ke reply ka wait karna bhi government job ke vacancies jaisa ho gaya hai 🤧😏
+</h1>
+
+<button onclick="nextPage()">
+Next 💌
+</button>
+
+</div>
+
+</div>
+
+<!-- Page 2 -->
+
+<div class="page bg2" id="page2">
+
+<div class="card">
+
+<div class="emoji">👀💗</div>
+
+<h1>
+Agar ye sab dekhne ke baad kuch samajh me aaya ho…
+to ek chhota sa reply kar dijiyega....💗👤
+</h1>
+
+</div>
+
+</div>
+
+<script>
+
+function nextPage(){
+
+document.getElementById("page1").classList.remove("active");
+
+document.getElementById("page2").classList.add("active");
+
+}
+
+</script>
+
+</body>
+</html>
